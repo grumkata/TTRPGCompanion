@@ -1,0 +1,19 @@
+<Application x:Class="App.UI.CompanionApp"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!-- WPF-UI's own base: control templates + a starting Light color set.
+                     Our ParchmentLight.xaml (merged last) overrides just the colors that
+                     matter most for the look; everything else falls back to WPF-UI's own
+                     Light defaults, so no control is ever left completely unstyled. -->
+                <ui:ThemesDictionary Theme="Light" />
+                <ui:ControlsDictionary />
+                <ResourceDictionary Source="Themes/ParchmentLight.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

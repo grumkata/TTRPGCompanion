@@ -1,0 +1,53 @@
+<ui:FluentWindow x:Class="App.UI.MainWindow"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+                 Title="TTRPG Companion"
+                 Height="600" Width="900"
+                 WindowStartupLocation="CenterScreen"
+                 Background="{DynamicResource ApplicationBackgroundBrush}">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <ui:TitleBar Grid.Row="0" Title="TTRPG Companion" />
+
+        <StackPanel Grid.Row="1" Margin="32" MaxWidth="520" HorizontalAlignment="Left">
+
+            <TextBlock Text="Classic Handbook"
+                       FontFamily="Georgia"
+                       FontSize="28"
+                       Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                       Margin="0,0,0,8" />
+
+            <TextBlock Text="First pass of the parchment theme: the palette and a light/dark toggle, nothing else yet."
+                       FontFamily="Georgia"
+                       FontSize="14"
+                       TextWrapping="Wrap"
+                       Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                       Margin="0,0,0,20" />
+
+            <ui:Card Margin="0,0,0,16" Padding="16">
+                <StackPanel>
+                    <TextBlock Text="Sample Card"
+                               FontFamily="Georgia"
+                               FontSize="16"
+                               Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                               Margin="0,0,0,8" />
+                    <TextBlock Text="Cards, buttons, and text all pick up the palette through WPF-UI's dynamic resources, so later screens inherit this for free."
+                               FontFamily="Georgia"
+                               TextWrapping="Wrap"
+                               Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+                </StackPanel>
+            </ui:Card>
+
+            <ui:Button x:Name="ThemeToggleButton"
+                       Content="Switch to dark mode"
+                       Appearance="Primary"
+                       Click="ThemeToggleButton_Click" />
+
+        </StackPanel>
+    </Grid>
+</ui:FluentWindow>
