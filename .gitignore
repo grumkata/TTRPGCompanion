@@ -1,0 +1,12 @@
+## .NET build artifacts
+bin/
+obj/
+
+## IDE folders
+.vs/
+.vscode/
+*.user
+
+## OS cruft
+.DS_Store
+Thumbs.db
